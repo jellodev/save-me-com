@@ -20,4 +20,4 @@ npm run dev
 ## 배포 (GitHub Pages)
 
 1. 저장소 Settings → Pages → Source 를 **GitHub Actions** 로 설정.
-2. `main` 에 push 하면 `.github/workflows/deploy.yml` 이 빌드해서 `https://<owner>.github.io/<repo>/` 로 배포한다.
+2. `main` 에 push 하면 `.github/workflows/deploy.yml` 이 빌드해서 `https://lab.jerry-nomad.com/<repo>/` 로 배포한다.
